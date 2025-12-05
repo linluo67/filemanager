@@ -1,0 +1,17 @@
+{
+    "app_name": "FileManager",   
+    "version": "1.0.0",   
+    "base_path": "/data",   
+    "upload": {
+        "max_size": 104857600,   
+        "allowed_types": [".txt", ".pdf", ".doc", ".jpg", ".png"]   
+    },
+    "search": {
+        "max_results": 100,   
+        "index_enabled": false   
+    },
+    "security": {
+        "hidden_files": true,   
+        "readonly_mode": false   
+    }
+}
